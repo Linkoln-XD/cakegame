@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="534.0" prefWidth="899.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.cartesting.cakegame.EndController">
+   <children>
+      <ImageView fitHeight="292.0" fitWidth="420.0" layoutX="240.0" layoutY="221.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../img/timer.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="232.0" fitWidth="274.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../img/score.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="232.0" fitWidth="274.0" layoutX="625.0" nodeOrientation="RIGHT_TO_LEFT" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../img/score.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="260.0" layoutY="103.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../img/gg.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="377.0" layoutY="60.0" text="THE END!">
+         <font>
+            <Font size="34.0" />
+         </font>
+      </Label>
+      <Label layoutX="292.0" layoutY="267.0" text="Now score:">
+         <font>
+            <Font size="28.0" />
+         </font>
+      </Label>
+      <Label layoutX="314.0" layoutY="323.0" text="Record:">
+         <font>
+            <Font size="28.0" />
+         </font>
+      </Label>
+      <Label fx:id="nsc" layoutX="471.0" layoutY="275.0" text="0">
+         <font>
+            <Font size="28.0" />
+         </font>
+      </Label>
+      <Label fx:id="rsc" layoutX="471.0" layoutY="323.0" text="0">
+         <font>
+            <Font size="28.0" />
+         </font>
+      </Label>
+       <Button fx:id="exb" layoutX="364.0" layoutY="471.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="173.0" style="-fx-font-family: 'Segoe UI', 'Arial', sans-serif;                -fx-font-size: 24px;                -fx-font-weight: bold;                -fx-text-fill: #000000;                -fx-background-color: #de99e1;                -fx-background-radius: 30px;                -fx-padding: 10px 30px;                -fx-cursor: hand;                -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 0, 2);" text="EXIT">
+           <font>
+               <Font name="System Bold" size="24.0" />
+           </font>
+       </Button>
+   </children>
+</AnchorPane>

@@ -1,21 +1,84 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.scene.control.Label?>
 <?import javafx.scene.image.Image?>
 <?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-
-<AnchorPane fx:id="anchor" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="550.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.cartesting.cakegame.HelloController">
+<AnchorPane fx:id="anchor" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="534.0" prefWidth="899.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.cartesting.cakegame.HelloController">
    <children>
-      <ImageView fx:id="background" fitHeight="550.0" fitWidth="900.0" pickOnBounds="true" preserveRatio="true" />
-      <ImageView fx:id="hero" fitHeight="100.0" fitWidth="100.0" layoutX="752.0" layoutY="408.0" pickOnBounds="true" preserveRatio="true">
+      <ImageView fx:id="background" fitHeight="550.0" fitWidth="900.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../../../img/PlayerBase64TRIMmil.png" />
+            <Image url="@../../../img/bg.png" />
+         </image></ImageView>
+      <ImageView fx:id="mob" fitHeight="266.0" fitWidth="239.0" layoutX="21.0" layoutY="187.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../img/mob.png" />
+         </image></ImageView>
+      <ImageView fx:id="mob1" fitHeight="266.0" fitWidth="239.0" layoutX="245.0" layoutY="187.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../img/mob.png" />
          </image>
       </ImageView>
-      <ImageView fx:id="mob" fitHeight="150.0" fitWidth="200.0" layoutX="77.0" layoutY="275.0" pickOnBounds="true" preserveRatio="true">
+      <ImageView fx:id="mob2" fitHeight="266.0" fitWidth="239.0" layoutX="484.0" layoutY="187.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../../../../../../../../Files/My%20Java%20Projects/NNTU%20KURS/Hotline%20Zombies%20v0.1.6/src/main/resources/img/ZombieBase.png" />
+            <Image url="@../../../img/mob.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="spawn" fitHeight="380.0" fitWidth="239.0" layoutX="714.0" layoutY="130.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../img/spawn.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="174.0" fitWidth="213.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../img/score.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="284.0" fitWidth="390.0" layoutX="245.0" layoutY="-51.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../img/timer.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="14.0" layoutY="32.0" text="Score:" textFill="#9742d0">
+         <font>
+            <Font name="Arial Black" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="score" layoutX="107.0" layoutY="32.0" text="0" textFill="#9742d0">
+         <font>
+            <Font name="Arial Black" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="timer" layoutX="404.0" layoutY="7.0" text="60" textFill="#9742d0">
+         <font>
+            <Font size="67.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="hero" fitHeight="174.0" fitWidth="179.0" layoutX="363.0" layoutY="320.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../img/gg.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="cakeSP" fitHeight="80.0" fitWidth="80.0" layoutX="744.0" layoutY="280.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../../../img/cake.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="wh1" fitHeight="80.0" fitWidth="80.0" layoutX="124.0" layoutY="170.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../../../img/cake.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="wh2" fitHeight="80.0" fitWidth="80.0" layoutX="364.0" layoutY="170.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../../../img/cake.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="wh3" fitHeight="80.0" fitWidth="80.0" layoutX="595.0" layoutY="170.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../../../img/cake.png" />
          </image>
       </ImageView>
    </children>

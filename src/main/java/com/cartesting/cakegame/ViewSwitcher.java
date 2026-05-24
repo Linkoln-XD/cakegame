@@ -18,8 +18,8 @@ public class ViewSwitcher {
     public static void setScene(Scene scene) {ViewSwitcher.scene = scene;}
 
     /**
-     * The method for switch scene.
-     * @param view is MyView status.
+     * The method for switch scene
+     * @param view is name of fxml-file
      */
     public static void switchTo(String view) {
         if(scene == null){

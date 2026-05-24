@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="534.0" prefWidth="899.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.cartesting.cakegame.PauseController">
+   <children>
+      <ImageView fitHeight="248.0" fitWidth="378.0" layoutX="261.0" layoutY="175.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../img/timer.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="256.0" fitWidth="232.0" layoutX="7.0" layoutY="301.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../img/gg2.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="351.0" layoutY="218.0" text="PAUSE" textFill="#c053e1">
+         <font>
+            <Font size="67.0" />
+         </font>
+      </Label>
+      <Label layoutX="225.0" layoutY="80.0" text="Please, press on Escape to resume">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

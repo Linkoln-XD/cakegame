@@ -68,69 +68,42 @@ public class Hero {
 
     Hero() {
         System.out.println("conh");
-        setUp();}
+        setUpImages();
+        setUp();
+        cdrs.start();
+    }
+
+    /**
+     * Timer for change a hero sprite
+     */
+    AnimationTimer cdrs = new AnimationTimer() {
+        @Override
+        public void handle(long l) {
+            if(getCake().getCakeType().equals(CakeType.NONE)){
+                setHeroImg(getHeroCdr()[0]);
+            } else {
+                setHeroImg(getHeroCdr()[1]);
+            }
+        }
+    };
 
     // Методы
 
-    /*private void setUpMove(){
-        AnimationTimer move = new AnimationTimer() {
-            @Override
-            public void handle(long l) {
-                HelloApplication.scene.setOnKeyPressed(e -> {
-                    if(e.getCode() == KeyCode.A && HelloApplication.gameState == GameState.GAME) {
-                        System.out.println("LH");
-                        setLeft(true);
-                        left = true;
-                    }
-                    if(e.getCode() == KeyCode.D && HelloApplication.gameState == GameState.GAME) {
-                        System.out.println("RH");
-                        right = true;
-                    }
-                });
-
-                HelloApplication.scene.setOnKeyReleased(e -> {
-                    if(e.getCode() == KeyCode.A && HelloApplication.gameState == GameState.GAME) {
-                        setLeft(false);
-                        left = false;
-                    }
-                    if(e.getCode() == KeyCode.D && HelloApplication.gameState == GameState.GAME) {
-                        right = false;
-                    }
-                });
-            }
-        };
-        System.out.println("Mvsu");
-        move.start();
+    /**
+     * Method for a set up sprites
+     */
+    private void setUpImages(){
+        this.heroImg = new Image(Objects.requireNonNull(CakeType.class.getResourceAsStream("/img/gg.png")));
+        this.heroCdr = new Image[2];
+        heroCdr[0] = new Image(Objects.requireNonNull(CakeType.class.getResourceAsStream("/img/gg.png")));
+        heroCdr[1] = new Image(Objects.requireNonNull(CakeType.class.getResourceAsStream("/img/gg2.png")));
     }
 
-    private void setUpAction(){
-        AnimationTimer action = new AnimationTimer() {
-            @Override
-            public void handle(long l) {
-                HelloApplication.scene.setOnKeyPressed(e -> {
-                    if(e.getCode() == KeyCode.F && HelloApplication.gameState == GameState.GAME) {
-                        actions = true;
-                    }
-                });
-
-                HelloApplication.scene.setOnKeyReleased(e -> {
-                    if(e.getCode() == KeyCode.F && HelloApplication.gameState == GameState.GAME) {
-                        actions = false;
-                    }
-                });
-            }
-        };
-        System.out.println("Actsu");
-        action.start();
-        System.out.println("Actsu");
-    }*/
-
+    /**
+     * Method for set up hero
+     */
     private void setUp(){
-        System.out.println("suh");
-        /*setUpMove();
-        setUpAction();*/
-        this.heroImg = new Image(Objects.requireNonNull(CakeType.class.getResourceAsStream("/img/PlayerBase64TRIMmil.png")));
-        System.out.println("suh");
+        this.cake = new Cake(CakeType.NONE);
         this.speed = 4;
     }
 
